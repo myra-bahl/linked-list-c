@@ -1,0 +1,8 @@
+Welcome to Linked List Demo!
+Inserted 10 at the beginning.
+Inserted 20 at the end.
+Inserted 30 at the end.
+List: 10 -> 20 -> 30 -> NULL
+List reversed successfully.
+List: 30 -> 20 -> 10 -> NULL
+Length: 3
